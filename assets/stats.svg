@@ -27,7 +27,7 @@
     <text class="lbl" x="172" y="118">private repos 🔒</text></g><g class="fade" style="animation-delay:0.30000000000000004s">
     <text class="num" x="32" y="164">174</text>
     <text class="lbl" x="32" y="182">commits · public</text></g><g class="fade" style="animation-delay:0.4s">
-    <text class="num" x="172" y="164">642</text>
+    <text class="num" x="172" y="164">656</text>
     <text class="lbl" x="172" y="182">commits · private 🔒</text></g><g class="fade" style="animation-delay:0.5s">
     <text class="num" x="32" y="228">3</text>
     <text class="lbl" x="32" y="246">contributions · last year</text></g><g class="fade" style="animation-delay:0.6s">
@@ -35,11 +35,11 @@
     <text class="lbl" x="172" y="246">stars earned</text></g>
 <text class="h" x="330" y="70">Languages</text>
 <clipPath id="bar"><rect x="330" y="80" width="438" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="330" y="80" width="438" height="10" fill="#2f2a52"/><rect class="grow" style="animation-delay:0.3s" x="330.00" y="80" width="195.18" height="10" fill="#3572A5"/><rect class="grow" style="animation-delay:0.36s" x="525.18" y="80" width="81.43" height="10" fill="#3178c6"/><rect class="grow" style="animation-delay:0.42s" x="606.60" y="80" width="74.29" height="10" fill="#e34c26"/><rect class="grow" style="animation-delay:0.48s" x="680.89" y="80" width="49.60" height="10" fill="#f1e05a"/><rect class="grow" style="animation-delay:0.54s" x="730.49" y="80" width="22.32" height="10" fill="#663399"/><rect class="grow" style="animation-delay:0.6s" x="752.81" y="80" width="8.33" height="10" fill="hsl(160 60% 60%)"/><rect class="grow" style="animation-delay:0.6599999999999999s" x="761.14" y="80" width="6.50" height="10" fill="#ff5a03"/><rect class="grow" style="animation-delay:0.72s" x="767.64" y="80" width="0.36" height="10" fill="hsl(161 60% 60%)"/></g>
+<g clip-path="url(#bar)"><rect x="330" y="80" width="438" height="10" fill="#2f2a52"/><rect class="grow" style="animation-delay:0.3s" x="330.00" y="80" width="194.82" height="10" fill="#3572A5"/><rect class="grow" style="animation-delay:0.36s" x="524.82" y="80" width="82.81" height="10" fill="#3178c6"/><rect class="grow" style="animation-delay:0.42s" x="607.63" y="80" width="73.82" height="10" fill="#e34c26"/><rect class="grow" style="animation-delay:0.48s" x="681.45" y="80" width="49.28" height="10" fill="#f1e05a"/><rect class="grow" style="animation-delay:0.54s" x="730.73" y="80" width="22.18" height="10" fill="#663399"/><rect class="grow" style="animation-delay:0.6s" x="752.91" y="80" width="8.28" height="10" fill="hsl(160 60% 60%)"/><rect class="grow" style="animation-delay:0.6599999999999999s" x="761.19" y="80" width="6.46" height="10" fill="#ff5a03"/><rect class="grow" style="animation-delay:0.72s" x="767.64" y="80" width="0.36" height="10" fill="hsl(161 60% 60%)"/></g>
 <g class="fade" style="animation-delay:0.5s"><circle cx="335" cy="112" r="5" fill="#3572A5"/>
-    <text class="txt" x="346" y="116">Python</text><text class="dim" x="530" y="116" text-anchor="end">44.6%</text></g><g class="fade" style="animation-delay:0.55s"><circle cx="555" cy="112" r="5" fill="#3178c6"/>
-    <text class="txt" x="566" y="116">TypeScript</text><text class="dim" x="750" y="116" text-anchor="end">18.6%</text></g><g class="fade" style="animation-delay:0.6s"><circle cx="335" cy="134" r="5" fill="#e34c26"/>
-    <text class="txt" x="346" y="138">HTML</text><text class="dim" x="530" y="138" text-anchor="end">17.0%</text></g><g class="fade" style="animation-delay:0.65s"><circle cx="555" cy="134" r="5" fill="#f1e05a"/>
+    <text class="txt" x="346" y="116">Python</text><text class="dim" x="530" y="116" text-anchor="end">44.5%</text></g><g class="fade" style="animation-delay:0.55s"><circle cx="555" cy="112" r="5" fill="#3178c6"/>
+    <text class="txt" x="566" y="116">TypeScript</text><text class="dim" x="750" y="116" text-anchor="end">18.9%</text></g><g class="fade" style="animation-delay:0.6s"><circle cx="335" cy="134" r="5" fill="#e34c26"/>
+    <text class="txt" x="346" y="138">HTML</text><text class="dim" x="530" y="138" text-anchor="end">16.9%</text></g><g class="fade" style="animation-delay:0.65s"><circle cx="555" cy="134" r="5" fill="#f1e05a"/>
     <text class="txt" x="566" y="138">JavaScript</text><text class="dim" x="750" y="138" text-anchor="end">11.3%</text></g><g class="fade" style="animation-delay:0.7s"><circle cx="335" cy="156" r="5" fill="#663399"/>
     <text class="txt" x="346" y="160">CSS</text><text class="dim" x="530" y="160" text-anchor="end">5.1%</text></g><g class="fade" style="animation-delay:0.75s"><circle cx="555" cy="156" r="5" fill="hsl(160 60% 60%)"/>
     <text class="txt" x="566" y="160">TeX</text><text class="dim" x="750" y="160" text-anchor="end">1.9%</text></g><g class="fade" style="animation-delay:0.8s"><circle cx="335" cy="178" r="5" fill="#ff5a03"/>
@@ -69,5 +69,5 @@
     <circle cx="608.2" cy="256" r="4" fill="#f1e05a"/><text class="txt" x="617.2" y="260">JavaScript</text></g><g class="fade" style="animation-delay:1.22s"><rect x="705.2" y="244" width="58.8" height="24" rx="12" fill="#e34c26" fill-opacity=".14" stroke="#e34c26" stroke-opacity=".6"/>
     <circle cx="718.2" cy="256" r="4" fill="#e34c26"/><text class="txt" x="727.2" y="260">HTML</text></g>
 </g>
-<text class="dim" x="776" y="392" text-anchor="end" font-size="10">incl. private repos (numbers only) · updated 2026-11-18</text>
+<text class="dim" x="776" y="392" text-anchor="end" font-size="10">incl. private repos (numbers only) · updated 2026-12-14</text>
 </svg>
